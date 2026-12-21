@@ -1,5 +1,5 @@
 === Musico ===
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
@@ -31,6 +31,10 @@ Updates and privacy
 The active theme checks updates.colorlib.com for releases using a one-way site identifier and platform versions. Disable checks with add_filter( 'musico_check_for_updates', '__return_false' ). WordPress controls automatic installation.
 
 == Changelog ==
+
+= 1.0.1 =
+* Add Appearance → Share your site. Administrators can opt in to a private Colorlib review, check status and withdraw without a plugin.
+
 = 1.0.0 =
 * Initial block theme with 6 guided designs, previews and Undo.
 
